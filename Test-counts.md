@@ -2,7 +2,7 @@
 
 Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`7d5fdeb45d53`](https://github.com/MHarris-SgyMd/OB1/commit/7d5fdeb45d535551f761ed19f3d3b7472a61987a) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41544837423) · 2026-11-02T23:27:43Z
+Commit [`5e4c7805048f`](https://github.com/MHarris-SgyMd/OB1/commit/5e4c7805048f8fd431d9964b5a6881365991927f) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41546436660) · 2026-11-02T23:39:53Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -16,6 +16,7 @@ Commit [`7d5fdeb45d53`](https://github.com/MHarris-SgyMd/OB1/commit/7d5fdeb45d53
 | `db/test-schema.ts` | width 768 | 3127 | 3127 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-upgrade.ts` | whole | 739 | 739 | 0 | 0 | data-layer |
+| `evals/eval-priority.ts` | --self-check | 79 | 79 | 0 | 0 | portable-server |
 | `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
 | `evals/eval-write-path.ts` | --gate | 4 | 4 | 0 | 0 | data-layer |
