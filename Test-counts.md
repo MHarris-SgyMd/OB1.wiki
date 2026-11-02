@@ -2,7 +2,7 @@
 
 Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`a960d6f05111`](https://github.com/MHarris-SgyMd/OB1/commit/a960d6f05111165f17291c47e31de12d703cdb55) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41539891819) · 2026-11-02T22:51:20Z
+Commit [`7d5fdeb45d53`](https://github.com/MHarris-SgyMd/OB1/commit/7d5fdeb45d535551f761ed19f3d3b7472a61987a) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41544837423) · 2026-11-02T23:27:43Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
