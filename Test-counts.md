@@ -2,7 +2,7 @@
 
 Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`7491fa0d3dbb`](https://github.com/MHarris-SgyMd/OB1/commit/7491fa0d3dbbec3dcd60e1c8e6d76345af6c06dd) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41715131299) · 2026-11-03T20:48:31Z
+Commit [`2e88f55c789a`](https://github.com/MHarris-SgyMd/OB1/commit/2e88f55c789a58d822b8e0a8f7acba52e075de2c) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41727043474) · 2026-11-03T22:06:55Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -41,11 +41,11 @@ Commit [`7491fa0d3dbb`](https://github.com/MHarris-SgyMd/OB1/commit/7491fa0d3dbb
 | `server-portable/test-plugins-sql.ts` | whole | 144 | 144 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 284 | 284 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 453 | 453 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 564 | 564 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 348 | 348 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard rest | 565 | 565 | 0 | 0 | preflight-rest |
+| `server-portable/test-rest-sql.ts` | whole | 356 | 356 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 576 | 576 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 1376 | 1376 | 0 | 0 | portable-server |
-| `server-portable/test-store-sql.ts` | whole | 301 | 301 | 0 | 0 | data-layer |
+| `server-portable/test-server.ts` | whole | 1382 | 1382 | 0 | 0 | portable-server |
+| `server-portable/test-store-sql.ts` | whole | 302 | 302 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 845 | 845 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 83 | 83 | 0 | 0 | data-layer |
 
