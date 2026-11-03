@@ -2,7 +2,7 @@
 
 Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`7e6e88973ee4`](https://github.com/MHarris-SgyMd/OB1/commit/7e6e88973ee444eddd3320651c7125e0864233d3) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41735151304) · 2026-11-03T23:02:14Z
+Commit [`50ed15d38a75`](https://github.com/MHarris-SgyMd/OB1/commit/50ed15d38a75fc80ea770f62b532a05d1a6bd8b7) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41738360556) · 2026-11-03T23:25:38Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -21,8 +21,8 @@ Commit [`7e6e88973ee4`](https://github.com/MHarris-SgyMd/OB1/commit/7e6e88973ee4
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
 | `evals/eval-write-path.ts` | --gate | 4 | 4 | 0 | 0 | data-layer |
 | `evals/eval-write-path.ts` | --self-check | 150 | 150 | 0 | 0 | portable-server |
-| `extensions/test-auth.ts` | whole | 333 | 333 | 0 | 0 | portable-server |
-| `extensions/test-tools.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
+| `extensions/test-auth.ts` | whole | 276 | 276 | 0 | 0 | portable-server |
+| `extensions/test-tools.ts` | whole | 28 | 28 | 0 | 0 | data-layer |
 | `extensions/test-writes.ts` | whole | 169 | 169 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 112 | 112 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 193 | 193 | 0 | 0 | portable-server |
@@ -37,7 +37,7 @@ Commit [`7e6e88973ee4`](https://github.com/MHarris-SgyMd/OB1/commit/7e6e88973ee4
 | `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
 | `server-portable/test-local-provider.ts` | whole | 231 | 231 | 0 | 0 | data-layer |
-| `server-portable/test-plugin-ports.ts` | whole | 457 | 457 | 0 | 0 | data-layer |
+| `server-portable/test-plugin-ports.ts` | whole | 637 | 637 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 144 | 144 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 284 | 284 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 453 | 453 | 0 | 0 | data-layer |
