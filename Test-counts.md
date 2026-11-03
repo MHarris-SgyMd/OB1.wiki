@@ -2,15 +2,15 @@
 
 Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`05b71faa33c7`](https://github.com/MHarris-SgyMd/OB1/commit/05b71faa33c7a2e3b9cd63c8a4899357d2f2b51e) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41566024277) · 2026-11-03T02:31:03Z
+Commit [`54fd61273e1f`](https://github.com/MHarris-SgyMd/OB1/commit/54fd61273e1f9caabdafcc52c86610656f2946c6) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41572882148) · 2026-11-03T03:38:57Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard extract | 452 | 452 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard long | 286 | 286 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard long | 288 | 288 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1174 | 1174 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard sleep | 105 | 105 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard sleep | 110 | 110 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
 | `db/test-schema.ts` | width 1024 | 3127 | 3127 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 768 | 3127 | 3127 | 0 | 0 | db-schema |
