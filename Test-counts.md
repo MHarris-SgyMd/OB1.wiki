@@ -2,7 +2,7 @@
 
 Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`596dee434e65`](https://github.com/MHarris-SgyMd/OB1/commit/596dee434e6599348fa2717f231a322a0a4a00be) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41655520394) · 2026-11-03T14:43:05Z
+Commit [`6f3288a80b62`](https://github.com/MHarris-SgyMd/OB1/commit/6f3288a80b628d91bb24b5103b23598549053b53) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41659252068) · 2026-11-03T15:05:43Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -12,10 +12,10 @@ Commit [`596dee434e65`](https://github.com/MHarris-SgyMd/OB1/commit/596dee434e65
 | `db/test-live.ts` | shard rest | 1174 | 1174 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 110 | 110 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 3127 | 3127 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 3127 | 3127 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 3154 | 3154 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 3154 | 3154 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
-| `db/test-upgrade.ts` | whole | 739 | 739 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 743 | 743 | 0 | 0 | data-layer |
 | `evals/eval-priority.ts` | --self-check | 79 | 79 | 0 | 0 | portable-server |
 | `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
