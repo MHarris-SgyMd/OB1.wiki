@@ -2,20 +2,20 @@
 
 Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`46da8d3191f2`](https://github.com/MHarris-SgyMd/OB1/commit/46da8d3191f29757c68724f2a47c6d9181475912) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41840286713) · 2026-11-04T13:45:59Z
+Commit [`761a1c31f471`](https://github.com/MHarris-SgyMd/OB1/commit/761a1c31f4717fd5a8a70ad0b6bcd865f3f5d0f7) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/41859559292) · 2026-11-04T15:41:52Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard extract | 479 | 479 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 318 | 318 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1120 | 1120 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1126 | 1126 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 110 | 110 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 3185 | 3185 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 3185 | 3185 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 3196 | 3196 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 3196 | 3196 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
-| `db/test-upgrade.ts` | whole | 747 | 747 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 753 | 753 | 0 | 0 | data-layer |
 | `evals/eval-priority.ts` | --self-check | 79 | 79 | 0 | 0 | portable-server |
 | `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
@@ -33,7 +33,7 @@ Commit [`46da8d3191f2`](https://github.com/MHarris-SgyMd/OB1/commit/46da8d3191f2
 | `server-portable/test-chunk-context.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
 | `server-portable/test-chunking.ts` | whole | 43 | 43 | 0 | 0 | data-layer |
 | `server-portable/test-e2e-sql.ts` | whole | 700 | 700 | 0 | 0 | data-layer |
-| `server-portable/test-egress.ts` | whole | 155 | 155 | 0 | 0 | data-layer |
+| `server-portable/test-egress.ts` | whole | 156 | 156 | 0 | 0 | data-layer |
 | `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
 | `server-portable/test-local-provider.ts` | whole | 231 | 231 | 0 | 0 | data-layer |
@@ -42,9 +42,9 @@ Commit [`46da8d3191f2`](https://github.com/MHarris-SgyMd/OB1/commit/46da8d3191f2
 | `server-portable/test-plugins.ts` | whole | 284 | 284 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 453 | 453 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 571 | 571 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 356 | 356 | 0 | 0 | data-layer |
+| `server-portable/test-rest-sql.ts` | whole | 364 | 364 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 576 | 576 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 1382 | 1382 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 1385 | 1385 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 302 | 302 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 845 | 845 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 83 | 83 | 0 | 0 | data-layer |
