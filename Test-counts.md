@@ -1,8 +1,8 @@
 # Test counts
 
-Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
+Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`d58cfc6387c2`](https://github.com/MHarris-SgyMd/OB1/commit/d58cfc6387c27046fe8f5f4c8b0d492ee0ab4b7f) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42036198037) · 2026-11-05T13:36:05Z
+Commit [`c4709ac6e3f2`](https://github.com/MHarris-SgyMd/OB1/commit/c4709ac6e3f22aad5e611c4377159c1000908fb0) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42044936553) · 2026-11-05T14:31:54Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
