@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`c4709ac6e3f2`](https://github.com/MHarris-SgyMd/OB1/commit/c4709ac6e3f22aad5e611c4377159c1000908fb0) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42044936553) · 2026-11-05T14:31:54Z
+Commit [`66b2487d0ead`](https://github.com/MHarris-SgyMd/OB1/commit/66b2487d0ead395003e3c49076504a950d79295c) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42061629839) · 2026-11-05T16:15:17Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -21,8 +21,8 @@ Commit [`c4709ac6e3f2`](https://github.com/MHarris-SgyMd/OB1/commit/c4709ac6e3f2
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
 | `evals/eval-write-path.ts` | --gate | 4 | 4 | 0 | 0 | data-layer |
 | `evals/eval-write-path.ts` | --self-check | 150 | 150 | 0 | 0 | portable-server |
-| `extensions/test-auth.ts` | whole | 216 | 216 | 0 | 0 | portable-server |
-| `extensions/test-writes.ts` | whole | 169 | 169 | 0 | 0 | data-layer |
+| `integrations/test-auth.ts` | whole | 211 | 211 | 0 | 0 | portable-server |
+| `integrations/test-writes.ts` | whole | 169 | 169 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 112 | 112 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 193 | 193 | 0 | 0 | portable-server |
 | `rest-client/test-client.ts` | whole | 184 | 184 | 0 | 0 | portable-server |
