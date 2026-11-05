@@ -2,14 +2,14 @@
 
 Each Fork Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Fork Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`a012d94ddb59`](https://github.com/MHarris-SgyMd/OB1/commit/a012d94ddb59c70ae3299ad59cadefadd44d1535) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42030927573) · 2026-11-05T13:01:27Z
+Commit [`d58cfc6387c2`](https://github.com/MHarris-SgyMd/OB1/commit/d58cfc6387c27046fe8f5f4c8b0d492ee0ab4b7f) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42036198037) · 2026-11-05T13:36:05Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard extract | 360 | 360 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 347 | 347 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1285 | 1285 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1286 | 1286 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 178 | 178 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
 | `db/test-schema.ts` | width 1024 | 3196 | 3196 | 0 | 0 | db-schema |
@@ -35,10 +35,10 @@ Commit [`a012d94ddb59`](https://github.com/MHarris-SgyMd/OB1/commit/a012d94ddb59
 | `server-portable/test-egress.ts` | whole | 156 | 156 | 0 | 0 | data-layer |
 | `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
-| `server-portable/test-local-provider.ts` | whole | 231 | 231 | 0 | 0 | data-layer |
+| `server-portable/test-local-provider.ts` | whole | 244 | 244 | 0 | 0 | data-layer |
 | `server-portable/test-plugin-ports.ts` | whole | 897 | 897 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 144 | 144 | 0 | 0 | data-layer |
-| `server-portable/test-plugins.ts` | whole | 284 | 284 | 0 | 0 | portable-server |
+| `server-portable/test-plugins.ts` | whole | 285 | 285 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 396 | 396 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 644 | 644 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 384 | 384 | 0 | 0 | data-layer |
