@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`12183a785cbe`](https://github.com/MHarris-SgyMd/OB1/commit/12183a785cbe079f2dbff6e1169fc59a73bf1ef8) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42296041804) · 2026-11-06T21:28:29Z
+Commit [`85a38bd29bf9`](https://github.com/MHarris-SgyMd/OB1/commit/85a38bd29bf92e5f1c95e58951bcb007e4128ac7) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42297497485) · 2026-11-06T21:38:56Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -13,8 +13,8 @@ Commit [`12183a785cbe`](https://github.com/MHarris-SgyMd/OB1/commit/12183a785cbe
 | `db/test-live.ts` | shard sleep | 178 | 178 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 43 | 43 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 3241 | 3241 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 3241 | 3241 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 3243 | 3243 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 3243 | 3243 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-upgrade.ts` | whole | 764 | 764 | 0 | 0 | data-layer |
 | `evals/eval-priority.ts` | --self-check | 79 | 79 | 0 | 0 | portable-server |
