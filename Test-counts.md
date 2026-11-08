@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`7bb1d4d3fe5f`](https://github.com/MHarris-SgyMd/OB1/commit/7bb1d4d3fe5fe512563c343bd2ad837908912a88) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42490301656) · 2026-11-08T14:39:55Z
+Commit [`124cd3047124`](https://github.com/MHarris-SgyMd/OB1/commit/124cd3047124620b5475740db4910a051556c477) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42513858558) · 2026-11-08T19:19:54Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -36,12 +36,12 @@ Commit [`7bb1d4d3fe5f`](https://github.com/MHarris-SgyMd/OB1/commit/7bb1d4d3fe5f
 | `server-portable/test-egress.ts` | whole | 156 | 156 | 0 | 0 | data-layer |
 | `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
-| `server-portable/test-local-provider.ts` | whole | 303 | 303 | 0 | 0 | data-layer |
+| `server-portable/test-local-provider.ts` | whole | 307 | 307 | 0 | 0 | data-layer |
 | `server-portable/test-plugin-ports.ts` | whole | 1169 | 1169 | 0 | 0 | data-layer |
-| `server-portable/test-plugins-sql.ts` | whole | 144 | 144 | 0 | 0 | data-layer |
+| `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 291 | 291 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 400 | 400 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 655 | 655 | 0 | 0 | preflight-rest |
+| `server-portable/test-preflight.ts` | shard rest | 657 | 657 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 430 | 430 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 652 | 652 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1490 | 1490 | 0 | 0 | portable-server |
