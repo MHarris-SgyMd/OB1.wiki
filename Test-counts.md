@@ -2,14 +2,14 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`54c17197c4b9`](https://github.com/MHarris-SgyMd/OB1/commit/54c17197c4b9125fbeb0962b0099230b8c9086e6) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42665005156) · 2026-11-09T17:36:36Z
+Commit [`cbac7e15bb14`](https://github.com/MHarris-SgyMd/OB1/commit/cbac7e15bb14e9c2a0620972e4386bb4b52a2fcf) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42668036653) · 2026-11-09T17:55:34Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard extract | 361 | 361 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 351 | 351 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1358 | 1358 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1373 | 1373 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 178 | 178 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 43 | 43 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
@@ -41,11 +41,11 @@ Commit [`54c17197c4b9`](https://github.com/MHarris-SgyMd/OB1/commit/54c17197c4b9
 | `server-portable/test-plugin-ports.ts` | whole | 1201 | 1201 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 291 | 291 | 0 | 0 | portable-server |
-| `server-portable/test-preflight.ts` | shard first | 400 | 400 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 669 | 669 | 0 | 0 | preflight-rest |
+| `server-portable/test-preflight.ts` | shard first | 401 | 401 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard rest | 670 | 670 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 468 | 468 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 663 | 663 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 1514 | 1514 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 1519 | 1519 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 313 | 313 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 849 | 849 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 83 | 83 | 0 | 0 | data-layer |
