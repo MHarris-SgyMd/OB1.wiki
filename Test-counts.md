@@ -2,21 +2,21 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`17c5cf014c29`](https://github.com/MHarris-SgyMd/OB1/commit/17c5cf014c290312efde99e3b3454fedd1063a0c) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42881572392) · 2026-11-10T19:12:22Z
+Commit [`751de927520d`](https://github.com/MHarris-SgyMd/OB1/commit/751de927520dac1ce19d1918ba601923e9e9bb76) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/42897742275) · 2026-11-10T20:49:08Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard extract | 361 | 361 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 359 | 359 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1373 | 1373 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1385 | 1385 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 178 | 178 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 43 | 43 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 3344 | 3344 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 3344 | 3344 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 3387 | 3387 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 3387 | 3387 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
-| `db/test-upgrade.ts` | whole | 785 | 785 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 793 | 793 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 93 | 93 | 0 | 0 | portable-server |
 | `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
@@ -43,7 +43,7 @@ Commit [`17c5cf014c29`](https://github.com/MHarris-SgyMd/OB1/commit/17c5cf014c29
 | `server-portable/test-plugins.ts` | whole | 306 | 306 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 401 | 401 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 679 | 679 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 481 | 481 | 0 | 0 | data-layer |
+| `server-portable/test-rest-sql.ts` | whole | 482 | 482 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 669 | 669 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1549 | 1549 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
