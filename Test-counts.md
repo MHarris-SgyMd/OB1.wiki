@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`95262b721988`](https://github.com/MHarris-SgyMd/OB1/commit/95262b72198856a64202eafa0861c5c1fc6a1945) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43078208012) · 2026-11-11T18:37:15Z
+Commit [`0f330a5212be`](https://github.com/MHarris-SgyMd/OB1/commit/0f330a5212be71e202d0ec8cabe8db20fcdcd65f) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43091831782) · 2026-11-11T20:04:23Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -18,6 +18,7 @@ Commit [`95262b721988`](https://github.com/MHarris-SgyMd/OB1/commit/95262b721988
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-upgrade.ts` | whole | 803 | 803 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
+| `evals/eval-inferred-priority.ts` | --self-check | 128 | 128 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
 | `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
