@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`cfe906bab652`](https://github.com/MHarris-SgyMd/OB1/commit/cfe906bab652d9d580ccebe8e9c5839290fc0959) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43281337903) · 2026-11-12T18:44:42Z
+Commit [`4eca26a5b606`](https://github.com/MHarris-SgyMd/OB1/commit/4eca26a5b6063ab45eddc9bf2f52d508a3da40bc) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43300680717) · 2026-11-12T20:38:39Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -13,10 +13,10 @@ Commit [`cfe906bab652`](https://github.com/MHarris-SgyMd/OB1/commit/cfe906bab652
 | `db/test-live.ts` | shard sleep | 178 | 178 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 43 | 43 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 3471 | 3471 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 3471 | 3471 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 3494 | 3494 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 3494 | 3494 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
-| `db/test-upgrade.ts` | whole | 818 | 818 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 824 | 824 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 128 | 128 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
@@ -46,7 +46,7 @@ Commit [`cfe906bab652`](https://github.com/MHarris-SgyMd/OB1/commit/cfe906bab652
 | `server-portable/test-preflight.ts` | shard rest | 684 | 684 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 505 | 505 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 684 | 684 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 1599 | 1599 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 1600 | 1600 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 876 | 876 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 83 | 83 | 0 | 0 | data-layer |
