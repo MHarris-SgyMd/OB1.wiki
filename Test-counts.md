@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`2c92ff40ffaa`](https://github.com/MHarris-SgyMd/OB1/commit/2c92ff40ffaa757bba787385025612feeb7b60f2) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43359467493) · 2026-11-13T03:41:00Z
+Commit [`5c9b93ba78f5`](https://github.com/MHarris-SgyMd/OB1/commit/5c9b93ba78f55cc7fc5b43fc4fdf5a7b524b3096) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43361945763) · 2026-11-13T04:03:47Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -18,7 +18,7 @@ Commit [`2c92ff40ffaa`](https://github.com/MHarris-SgyMd/OB1/commit/2c92ff40ffaa
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-upgrade.ts` | whole | 824 | 824 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
-| `evals/eval-inferred-priority.ts` | --self-check | 128 | 128 | 0 | 0 | portable-server |
+| `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
 | `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
@@ -44,11 +44,11 @@ Commit [`2c92ff40ffaa`](https://github.com/MHarris-SgyMd/OB1/commit/2c92ff40ffaa
 | `server-portable/test-plugins.ts` | whole | 306 | 306 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 401 | 401 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 685 | 685 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 515 | 515 | 0 | 0 | data-layer |
+| `server-portable/test-rest-sql.ts` | whole | 518 | 518 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 704 | 704 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1624 | 1624 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
-| `server-portable/test-thoughts.ts` | whole | 876 | 876 | 0 | 0 | portable-server |
+| `server-portable/test-thoughts.ts` | whole | 886 | 886 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 83 | 83 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
