@@ -2,12 +2,12 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`c860210bdaff`](https://github.com/MHarris-SgyMd/OB1/commit/c860210bdaff47e1d2a37129a72929bc9e115c87) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43509866983) · 2026-11-13T21:30:34Z
+Commit [`27ea5b191acc`](https://github.com/MHarris-SgyMd/OB1/commit/27ea5b191acc12d61e0a79ec13054912bb8c8093) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43520214870) · 2026-11-13T22:43:14Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
-| `db/test-live.ts` | shard extract | 370 | 370 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard extract | 382 | 382 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 369 | 369 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1422 | 1422 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 178 | 178 | 0 | 0 | db-live |
@@ -48,7 +48,7 @@ Commit [`c860210bdaff`](https://github.com/MHarris-SgyMd/OB1/commit/c860210bdaff
 | `server-portable/test-rest.ts` | whole | 707 | 707 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1629 | 1629 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
-| `server-portable/test-thoughts.ts` | whole | 915 | 915 | 0 | 0 | portable-server |
+| `server-portable/test-thoughts.ts` | whole | 949 | 949 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 83 | 83 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
