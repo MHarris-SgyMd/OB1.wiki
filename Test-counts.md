@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`0cd5c7669882`](https://github.com/MHarris-SgyMd/OB1/commit/0cd5c7669882434faa327d519a9bc063cb781407) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43895794021) · 2026-11-16T15:34:33Z
+Commit [`b47103f379b5`](https://github.com/MHarris-SgyMd/OB1/commit/b47103f379b5c364080d47709c27fca46a3693d1) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/43921172647) · 2026-11-16T17:52:27Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -13,10 +13,10 @@ Commit [`0cd5c7669882`](https://github.com/MHarris-SgyMd/OB1/commit/0cd5c7669882
 | `db/test-live.ts` | shard sleep | 179 | 179 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 62 | 62 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 3622 | 3622 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 3622 | 3622 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 3634 | 3634 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 3634 | 3634 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
-| `db/test-upgrade.ts` | whole | 857 | 857 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 862 | 862 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
@@ -28,7 +28,7 @@ Commit [`0cd5c7669882`](https://github.com/MHarris-SgyMd/OB1/commit/0cd5c7669882
 | `integrations/test-writes.ts` | whole | 76 | 76 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 115 | 115 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 195 | 195 | 0 | 0 | portable-server |
-| `rest-client/test-client.ts` | whole | 212 | 212 | 0 | 0 | portable-server |
+| `rest-client/test-client.ts` | whole | 214 | 214 | 0 | 0 | portable-server |
 | `server-portable/test-agents.ts` | whole | 107 | 107 | 0 | 0 | data-layer |
 | `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
 | `server-portable/test-auth.ts` | whole | 214 | 214 | 0 | 0 | portable-server |
@@ -42,14 +42,14 @@ Commit [`0cd5c7669882`](https://github.com/MHarris-SgyMd/OB1/commit/0cd5c7669882
 | `server-portable/test-plugin-ports.ts` | whole | 1345 | 1345 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
-| `server-portable/test-preflight.ts` | shard first | 401 | 401 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard first | 405 | 405 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 691 | 691 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 521 | 521 | 0 | 0 | data-layer |
-| `server-portable/test-rest.ts` | whole | 714 | 714 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 1652 | 1652 | 0 | 0 | portable-server |
+| `server-portable/test-rest-sql.ts` | whole | 534 | 534 | 0 | 0 | data-layer |
+| `server-portable/test-rest.ts` | whole | 721 | 721 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 1663 | 1663 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 955 | 955 | 0 | 0 | portable-server |
-| `server-portable/test-update-delete.ts` | whole | 83 | 83 | 0 | 0 | data-layer |
+| `server-portable/test-update-delete.ts` | whole | 93 | 93 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
