@@ -2,16 +2,16 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`8bcf9198c039`](https://github.com/MHarris-SgyMd/OB1/commit/8bcf9198c0396052202abfa7a6e01dd9b83da7b2) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44140651902) · 2026-11-17T17:56:36Z
+Commit [`ea0fec7303c5`](https://github.com/MHarris-SgyMd/OB1/commit/ea0fec7303c577bc864a3b6ad356db7d59332c70) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44145843205) · 2026-11-17T18:25:45Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard extract | 384 | 384 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 369 | 369 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1429 | 1429 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1423 | 1423 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 179 | 179 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard sweep | 62 | 62 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard sweep | 77 | 77 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
 | `db/test-schema.ts` | width 1024 | 3643 | 3643 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 768 | 3643 | 3643 | 0 | 0 | db-schema |
@@ -48,7 +48,7 @@ Commit [`8bcf9198c039`](https://github.com/MHarris-SgyMd/OB1/commit/8bcf9198c039
 | `server-portable/test-rest.ts` | whole | 727 | 727 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1677 | 1677 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
-| `server-portable/test-thoughts.ts` | whole | 955 | 955 | 0 | 0 | portable-server |
+| `server-portable/test-thoughts.ts` | whole | 959 | 959 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 93 | 93 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
