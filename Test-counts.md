@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`90d3031ff52e`](https://github.com/MHarris-SgyMd/OB1/commit/90d3031ff52ecf8e5066f54da6a9d3df935f3dd2) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44083727406) · 2026-11-17T12:40:11Z
+Commit [`762a084d3b25`](https://github.com/MHarris-SgyMd/OB1/commit/762a084d3b25cc7a22b572ab7911ead2d4e03deb) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44092867388) · 2026-11-17T13:37:04Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -13,10 +13,10 @@ Commit [`90d3031ff52e`](https://github.com/MHarris-SgyMd/OB1/commit/90d3031ff52e
 | `db/test-live.ts` | shard sleep | 179 | 179 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 62 | 62 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 3634 | 3634 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 3634 | 3634 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 3641 | 3641 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 3641 | 3641 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
-| `db/test-upgrade.ts` | whole | 862 | 862 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 865 | 865 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
@@ -28,7 +28,7 @@ Commit [`90d3031ff52e`](https://github.com/MHarris-SgyMd/OB1/commit/90d3031ff52e
 | `integrations/test-writes.ts` | whole | 76 | 76 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 115 | 115 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 228 | 228 | 0 | 0 | portable-server |
-| `rest-client/test-client.ts` | whole | 214 | 214 | 0 | 0 | portable-server |
+| `rest-client/test-client.ts` | whole | 216 | 216 | 0 | 0 | portable-server |
 | `server-portable/test-agents.ts` | whole | 107 | 107 | 0 | 0 | data-layer |
 | `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
 | `server-portable/test-auth.ts` | whole | 214 | 214 | 0 | 0 | portable-server |
@@ -44,9 +44,9 @@ Commit [`90d3031ff52e`](https://github.com/MHarris-SgyMd/OB1/commit/90d3031ff52e
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 405 | 405 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 691 | 691 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 534 | 534 | 0 | 0 | data-layer |
-| `server-portable/test-rest.ts` | whole | 721 | 721 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 1664 | 1664 | 0 | 0 | portable-server |
+| `server-portable/test-rest-sql.ts` | whole | 535 | 535 | 0 | 0 | data-layer |
+| `server-portable/test-rest.ts` | whole | 727 | 727 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 1677 | 1677 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 955 | 955 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 93 | 93 | 0 | 0 | data-layer |
