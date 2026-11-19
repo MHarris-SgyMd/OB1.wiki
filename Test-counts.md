@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`bb2d64832bcd`](https://github.com/MHarris-SgyMd/OB1/commit/bb2d64832bcdb66c5dddb3d08e16435f57553d6a) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44529853317) · 2026-11-19T13:15:00Z
+Commit [`4ecfb3dfb67f`](https://github.com/MHarris-SgyMd/OB1/commit/4ecfb3dfb67f5ab8883dd450779103b2cc0396e7) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44538524681) · 2026-11-19T14:07:08Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -11,7 +11,7 @@ Commit [`bb2d64832bcd`](https://github.com/MHarris-SgyMd/OB1/commit/bb2d64832bcd
 | `db/test-live.ts` | shard long | 374 | 374 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1430 | 1430 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 179 | 179 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard sweep | 77 | 77 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard sweep | 92 | 92 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
 | `db/test-schema.ts` | width 1024 | 3645 | 3645 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 768 | 3645 | 3645 | 0 | 0 | db-schema |
@@ -43,7 +43,7 @@ Commit [`bb2d64832bcd`](https://github.com/MHarris-SgyMd/OB1/commit/bb2d64832bcd
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 407 | 407 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 694 | 694 | 0 | 0 | preflight-rest |
+| `server-portable/test-preflight.ts` | shard rest | 711 | 711 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 548 | 548 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 744 | 744 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1729 | 1729 | 0 | 0 | portable-server |
