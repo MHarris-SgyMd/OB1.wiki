@@ -2,16 +2,16 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`42ab662aa217`](https://github.com/MHarris-SgyMd/OB1/commit/42ab662aa217f9966c9afa5e9f06f06bb56719ec) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44557642841) · 2026-11-19T15:51:47Z
+Commit [`084c988e03e6`](https://github.com/MHarris-SgyMd/OB1/commit/084c988e03e6b802b2d433e552f1552faf3c4611) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44570891422) · 2026-11-19T17:02:09Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard extract | 384 | 384 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 386 | 386 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1430 | 1430 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1419 | 1419 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 179 | 179 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard sweep | 92 | 92 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard sweep | 112 | 112 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
 | `db/test-schema.ts` | width 1024 | 3645 | 3645 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 768 | 3645 | 3645 | 0 | 0 | db-schema |
@@ -35,7 +35,7 @@ Commit [`42ab662aa217`](https://github.com/MHarris-SgyMd/OB1/commit/42ab662aa217
 | `server-portable/test-chunk-context.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
 | `server-portable/test-chunking.ts` | whole | 43 | 43 | 0 | 0 | data-layer |
 | `server-portable/test-e2e-sql.ts` | whole | 762 | 762 | 0 | 0 | data-layer |
-| `server-portable/test-egress.ts` | whole | 164 | 164 | 0 | 0 | data-layer |
+| `server-portable/test-egress.ts` | whole | 167 | 167 | 0 | 0 | data-layer |
 | `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
 | `server-portable/test-local-provider.ts` | whole | 322 | 322 | 0 | 0 | data-layer |
