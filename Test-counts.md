@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`1eb5a037592b`](https://github.com/MHarris-SgyMd/OB1/commit/1eb5a037592b1709d2e618090b7cc73377680206) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44843698410) · 2026-11-21T00:35:09Z
+Commit [`1e702e002d33`](https://github.com/MHarris-SgyMd/OB1/commit/1e702e002d3351f3521ad96040931c31980e8e6c) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44846220524) · 2026-11-21T01:06:20Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -21,24 +21,37 @@ Commit [`1eb5a037592b`](https://github.com/MHarris-SgyMd/OB1/commit/1eb5a037592b
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
+| `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
+| `evals/eval-write-path.ts` | --gate | 4 | 4 | 0 | 0 | data-layer |
 | `evals/eval-write-path.ts` | --self-check | 150 | 150 | 0 | 0 | portable-server |
 | `integrations/test-auth.ts` | whole | 148 | 148 | 0 | 0 | portable-server |
+| `integrations/test-writes.ts` | whole | 76 | 76 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 115 | 115 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 297 | 297 | 0 | 0 | portable-server |
 | `rest-client/test-client.ts` | whole | 220 | 220 | 0 | 0 | portable-server |
+| `server-portable/test-agents.ts` | whole | 107 | 107 | 0 | 0 | data-layer |
+| `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
 | `server-portable/test-auth.ts` | whole | 216 | 216 | 0 | 0 | portable-server |
+| `server-portable/test-chunk-context.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
+| `server-portable/test-chunking.ts` | whole | 43 | 43 | 0 | 0 | data-layer |
 | `server-portable/test-e2e-sql.ts` | whole | 762 | 762 | 0 | 0 | data-layer |
+| `server-portable/test-egress.ts` | whole | 167 | 167 | 0 | 0 | data-layer |
+| `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
+| `server-portable/test-local-provider.ts` | whole | 322 | 322 | 0 | 0 | data-layer |
+| `server-portable/test-plugin-ports.ts` | whole | 1357 | 1357 | 0 | 0 | data-layer |
+| `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 407 | 407 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 711 | 711 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 556 | 555 | 1 | 0 | data-layer |
+| `server-portable/test-rest-sql.ts` | whole | 556 | 556 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 744 | 744 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1789 | 1789 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 960 | 960 | 0 | 0 | portable-server |
+| `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Jobs that did not succeed, whose rows may be missing or partial: `data-layer` (failure).
+Every job that runs suites succeeded.
