@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`935fda74c276`](https://github.com/MHarris-SgyMd/OB1/commit/935fda74c2763afc84b41ec941202ab5d5b93662) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44872213309) · 2026-11-21T05:55:05Z
+Commit [`1e7ba0da97d0`](https://github.com/MHarris-SgyMd/OB1/commit/1e7ba0da97d00726f3b1b71b09b314ce3b8a669e) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/44875282784) · 2026-11-21T06:31:57Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -10,14 +10,14 @@ Commit [`935fda74c276`](https://github.com/MHarris-SgyMd/OB1/commit/935fda74c276
 | `db/test-live.ts` | shard claims | 242 | 242 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 384 | 384 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 338 | 338 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1242 | 1242 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1243 | 1243 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 101 | 101 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 3685 | 3685 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 3685 | 3685 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 3695 | 3695 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 3695 | 3695 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
-| `db/test-upgrade.ts` | whole | 871 | 871 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 874 | 874 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
