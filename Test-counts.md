@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`3d32906b3594`](https://github.com/MHarris-SgyMd/OB1/commit/3d32906b359493d9976f4ef4592139afe34f6dac) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45232810079) · 2026-11-23T18:06:12Z
+Commit [`47459f2e82d1`](https://github.com/MHarris-SgyMd/OB1/commit/47459f2e82d13a4298201ab9d1f2cdd3bd4b1238) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45252407552) · 2026-11-23T19:56:05Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -10,7 +10,7 @@ Commit [`3d32906b3594`](https://github.com/MHarris-SgyMd/OB1/commit/3d32906b3594
 | `db/test-live.ts` | shard claims | 247 | 247 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 384 | 384 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 338 | 338 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1248 | 1248 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1280 | 1280 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 101 | 101 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
@@ -50,7 +50,7 @@ Commit [`3d32906b3594`](https://github.com/MHarris-SgyMd/OB1/commit/3d32906b3594
 | `server-portable/test-rest.ts` | whole | 751 | 751 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1800 | 1800 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
-| `server-portable/test-thoughts.ts` | whole | 960 | 960 | 0 | 0 | portable-server |
+| `server-portable/test-thoughts.ts` | whole | 1036 | 1036 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
