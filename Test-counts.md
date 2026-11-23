@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`3ab8426257e2`](https://github.com/MHarris-SgyMd/OB1/commit/3ab8426257e209fbe39da6ccaaf96a9a116004df) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45219091381) · 2026-11-23T16:49:04Z
+Commit [`59762a3e9f3f`](https://github.com/MHarris-SgyMd/OB1/commit/59762a3e9f3f9f4e4456cfc67ce5da7dfb021847) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45223664843) · 2026-11-23T17:13:57Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -10,7 +10,7 @@ Commit [`3ab8426257e2`](https://github.com/MHarris-SgyMd/OB1/commit/3ab8426257e2
 | `db/test-live.ts` | shard claims | 247 | 247 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 384 | 384 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 338 | 338 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1246 | 1246 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1248 | 1248 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 101 | 101 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
@@ -44,7 +44,7 @@ Commit [`3ab8426257e2`](https://github.com/MHarris-SgyMd/OB1/commit/3ab8426257e2
 | `server-portable/test-plugin-ports.ts` | whole | 1357 | 1357 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
-| `server-portable/test-preflight.ts` | shard first | 427 | 427 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard first | 432 | 432 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 712 | 712 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 559 | 559 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 751 | 751 | 0 | 0 | portable-server |
