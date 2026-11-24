@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`5a8598019031`](https://github.com/MHarris-SgyMd/OB1/commit/5a8598019031ccd2ddbabe3a29fb30e8e768d686) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45399489807) · 2026-11-24T13:12:23Z
+Commit [`5dfe447af5fb`](https://github.com/MHarris-SgyMd/OB1/commit/5dfe447af5fbc29492119d09cbc1b22777864873) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45405386507) · 2026-11-24T13:52:31Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -17,7 +17,7 @@ Commit [`5a8598019031`](https://github.com/MHarris-SgyMd/OB1/commit/5a8598019031
 | `db/test-schema.ts` | width 1024 | 3773 | 3773 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 768 | 3773 | 3773 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
-| `db/test-upgrade.ts` | whole | 894 | 894 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 908 | 908 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-claim-validity.ts` | --self-check | 162 | 162 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
