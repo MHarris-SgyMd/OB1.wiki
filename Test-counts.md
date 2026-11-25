@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`1a5b0a47fbad`](https://github.com/MHarris-SgyMd/OB1/commit/1a5b0a47fbad8447a4d7b1bac70aee3ac893e9a6) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45552844196) · 2026-11-25T05:29:11Z
+Commit [`5bd94627c21a`](https://github.com/MHarris-SgyMd/OB1/commit/5bd94627c21ab2fc4167f8209a8cf79daae2eda6) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45654115387) · 2026-11-25T16:37:04Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -10,13 +10,12 @@ Commit [`1a5b0a47fbad`](https://github.com/MHarris-SgyMd/OB1/commit/1a5b0a47fbad
 | `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 385 | 385 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 338 | 338 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1285 | 1285 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1285 | 1284 | 1 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 101 | 101 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
 | `db/test-schema.ts` | width 1024 | 3808 | 3808 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 768 | 3808 | 3808 | 0 | 0 | db-schema |
-| `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-upgrade.ts` | whole | 915 | 915 | 0 | 0 | data-layer |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-claim-validity.ts` | --self-check | 162 | 162 | 0 | 0 | portable-server |
@@ -55,4 +54,4 @@ Commit [`1a5b0a47fbad`](https://github.com/MHarris-SgyMd/OB1/commit/1a5b0a47fbad
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Every job that runs suites succeeded.
+Jobs that did not succeed, whose rows may be missing or partial: `db-live` (failure).
