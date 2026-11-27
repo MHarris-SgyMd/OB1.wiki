@@ -2,15 +2,15 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`8e8bce4a0db9`](https://github.com/MHarris-SgyMd/OB1/commit/8e8bce4a0db9880de92e403ca4702263141df64f) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/45960458917) · 2026-11-27T07:52:53Z
+Commit [`9ba376633259`](https://github.com/MHarris-SgyMd/OB1/commit/9ba376633259eb7f6154a813a630749fb6c87c00) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/46052581713) · 2026-11-27T19:01:04Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard claims | 255 | 255 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard extract | 385 | 385 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard extract | 386 | 386 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 338 | 338 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1285 | 1285 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1350 | 1350 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 101 | 101 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
@@ -44,13 +44,13 @@ Commit [`8e8bce4a0db9`](https://github.com/MHarris-SgyMd/OB1/commit/8e8bce4a0db9
 | `server-portable/test-plugin-ports.ts` | whole | 1357 | 1357 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
-| `server-portable/test-preflight.ts` | shard first | 433 | 433 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 712 | 712 | 0 | 0 | preflight-rest |
+| `server-portable/test-preflight.ts` | shard first | 439 | 439 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard rest | 715 | 715 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 563 | 563 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 751 | 751 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1800 | 1800 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
-| `server-portable/test-thoughts.ts` | whole | 1052 | 1052 | 0 | 0 | portable-server |
+| `server-portable/test-thoughts.ts` | whole | 1072 | 1072 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
