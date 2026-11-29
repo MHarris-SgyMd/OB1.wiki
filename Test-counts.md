@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`caac804d83d2`](https://github.com/MHarris-SgyMd/OB1/commit/caac804d83d205652d1a00c779f41b319df005dd) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/46308072127) · 2026-11-29T20:58:25Z
+Commit [`7cebf0f88cf8`](https://github.com/MHarris-SgyMd/OB1/commit/7cebf0f88cf8947ba142e3c30837fa054c9fcba7) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/46310850604) · 2026-11-29T21:21:43Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -10,7 +10,7 @@ Commit [`caac804d83d2`](https://github.com/MHarris-SgyMd/OB1/commit/caac804d83d2
 | `db/test-live.ts` | shard claims | 255 | 255 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 386 | 386 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 338 | 338 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1373 | 1373 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1374 | 1374 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 101 | 101 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
@@ -49,11 +49,11 @@ Commit [`caac804d83d2`](https://github.com/MHarris-SgyMd/OB1/commit/caac804d83d2
 | `server-portable/test-preflight.ts` | shard rest | 718 | 718 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 580 | 580 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 813 | 813 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 1823 | 1823 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 1826 | 1826 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 316 | 316 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 1072 | 1072 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Jobs that did not succeed, whose rows may be missing or partial: `db-live` (cancelled).
+Every job that runs suites succeeded.
