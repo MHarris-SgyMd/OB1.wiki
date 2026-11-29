@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`a8e21dd2e64a`](https://github.com/MHarris-SgyMd/OB1/commit/a8e21dd2e64a85f82edf9198b2edbcef6a84e253) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/46304366974) · 2026-11-29T20:15:31Z
+Commit [`caac804d83d2`](https://github.com/MHarris-SgyMd/OB1/commit/caac804d83d205652d1a00c779f41b319df005dd) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/46308072127) · 2026-11-29T20:58:25Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -56,4 +56,4 @@ Commit [`a8e21dd2e64a`](https://github.com/MHarris-SgyMd/OB1/commit/a8e21dd2e64a
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Every job that runs suites succeeded.
+Jobs that did not succeed, whose rows may be missing or partial: `db-live` (cancelled).
