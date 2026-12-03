@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`48a0963d21ea`](https://github.com/MHarris-SgyMd/OB1/commit/48a0963d21ea2c9ba68353ef8d97c6a2462dfecb) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/47026182720) · 2026-12-03T03:24:30Z
+Commit [`58b3e21e46af`](https://github.com/MHarris-SgyMd/OB1/commit/58b3e21e46aff598776354e6c7996ee25b29a879) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/47028792657) · 2026-12-03T03:44:23Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -30,7 +30,7 @@ Commit [`48a0963d21ea`](https://github.com/MHarris-SgyMd/OB1/commit/48a0963d21ea
 | `integrations/test-auth.ts` | whole | 148 | 148 | 0 | 0 | portable-server |
 | `integrations/test-writes.ts` | whole | 76 | 76 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 115 | 115 | 0 | 3 | portable-server |
-| `mcp-server/test-mcp.ts` | whole | 349 | 349 | 0 | 0 | portable-server |
+| `mcp-server/test-mcp.ts` | whole | 369 | 369 | 0 | 0 | portable-server |
 | `rest-client/test-client.ts` | whole | 230 | 230 | 0 | 0 | portable-server |
 | `server-portable/test-agents.ts` | whole | 117 | 117 | 0 | 0 | data-layer |
 | `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
