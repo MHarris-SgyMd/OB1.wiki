@@ -2,13 +2,13 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`7754734b1c6c`](https://github.com/MHarris-SgyMd/OB1/commit/7754734b1c6c7d837a15617bb4db7dd104d49154) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/47491192457) · 2026-12-05T07:02:28Z
+Commit [`e3422d031e21`](https://github.com/MHarris-SgyMd/OB1/commit/e3422d031e2178d7b2ceb33ccdb4b4051afa1b3c) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/47494297843) · 2026-12-05T07:38:55Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `compat/supabase-sql/test-compat.ts` | whole | 302 | 302 | 0 | 0 | compat-shim |
 | `db/test-live.ts` | shard claims | 255 | 255 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard extract | 386 | 386 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard extract | 446 | 446 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 338 | 338 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1391 | 1391 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
@@ -27,8 +27,8 @@ Commit [`7754734b1c6c`](https://github.com/MHarris-SgyMd/OB1/commit/7754734b1c6c
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
 | `evals/eval-write-path.ts` | --gate | 4 | 4 | 0 | 0 | data-layer |
 | `evals/eval-write-path.ts` | --self-check | 150 | 150 | 0 | 0 | portable-server |
-| `integrations/test-auth.ts` | whole | 94 | 94 | 0 | 0 | portable-server |
-| `integrations/test-writes.ts` | whole | 36 | 36 | 0 | 0 | data-layer |
+| `integrations/test-auth.ts` | whole | 67 | 67 | 0 | 0 | portable-server |
+| `integrations/test-writes.ts` | whole | 29 | 29 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 115 | 115 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 369 | 369 | 0 | 0 | portable-server |
 | `rest-client/test-client.ts` | whole | 230 | 230 | 0 | 0 | portable-server |
