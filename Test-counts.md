@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`8fe55dc9be2d`](https://github.com/MHarris-SgyMd/OB1/commit/8fe55dc9be2db3f55bbada5ff960c3c6e9c4744b) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48131628977) · 2026-12-08T18:43:04Z
+Commit [`fa85ebf33395`](https://github.com/MHarris-SgyMd/OB1/commit/fa85ebf33395f02f4125174cc01e4bea446c7348) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48148744294) · 2026-12-08T20:14:42Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -28,7 +28,7 @@ Commit [`8fe55dc9be2d`](https://github.com/MHarris-SgyMd/OB1/commit/8fe55dc9be2d
 | `evals/eval-write-path.ts` | --gate | 4 | 4 | 0 | 0 | data-layer |
 | `evals/eval-write-path.ts` | --self-check | 150 | 150 | 0 | 0 | portable-server |
 | `integrations/test-auth.ts` | whole | 67 | 67 | 0 | 0 | portable-server |
-| `integrations/test-writes.ts` | whole | 29 | 29 | 0 | 0 | data-layer |
+| `integrations/test-writes.ts` | whole | 19 | 19 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 116 | 116 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 370 | 370 | 0 | 0 | portable-server |
 | `rest-client/test-client.ts` | whole | 230 | 230 | 0 | 0 | portable-server |
@@ -47,7 +47,7 @@ Commit [`8fe55dc9be2d`](https://github.com/MHarris-SgyMd/OB1/commit/8fe55dc9be2d
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 457 | 457 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 747 | 747 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 622 | 622 | 0 | 0 | data-layer |
+| `server-portable/test-rest-sql.ts` | whole | 646 | 646 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 848 | 848 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 1903 | 1903 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 338 | 338 | 0 | 0 | data-layer |
