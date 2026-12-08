@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`5ea5e3d5c44f`](https://github.com/MHarris-SgyMd/OB1/commit/5ea5e3d5c44f785b1a46df7b7545317f0d63495d) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48154318202) · 2026-12-08T20:38:27Z
+Commit [`2e452d466669`](https://github.com/MHarris-SgyMd/OB1/commit/2e452d466669db2437922149d97ab4f5ea1482fb) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48158869342) · 2026-12-08T21:02:51Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -12,7 +12,7 @@ Commit [`5ea5e3d5c44f`](https://github.com/MHarris-SgyMd/OB1/commit/5ea5e3d5c44f
 | `db/test-live.ts` | shard long | 338 | 338 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1391 | 1391 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard sweep | 153 | 153 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard sweep | 154 | 154 | 0 | 0 | db-live |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
 | `db/test-schema.ts` | width 1024 | 3972 | 3972 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 768 | 3972 | 3972 | 0 | 0 | db-schema |
