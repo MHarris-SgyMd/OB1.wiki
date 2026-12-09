@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`5f993955a7c6`](https://github.com/MHarris-SgyMd/OB1/commit/5f993955a7c614164fef83f02058fe95fdffd254) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48381892985) · 2026-12-09T19:16:40Z
+Commit [`46db9eb5dac1`](https://github.com/MHarris-SgyMd/OB1/commit/46db9eb5dac18e38917f62c7a072adbe61c734ac) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48386109402) · 2026-12-09T19:37:06Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -22,24 +22,37 @@ Commit [`5f993955a7c6`](https://github.com/MHarris-SgyMd/OB1/commit/5f993955a7c6
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
 | `evals/eval-priority-gates.ts` | --self-check | 43 | 43 | 0 | 0 | portable-server |
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
+| `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
+| `evals/eval-write-path.ts` | --gate | 4 | 4 | 0 | 0 | data-layer |
 | `evals/eval-write-path.ts` | --self-check | 150 | 150 | 0 | 0 | portable-server |
 | `integrations/test-auth.ts` | whole | 67 | 67 | 0 | 0 | portable-server |
+| `integrations/test-writes.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 116 | 116 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 394 | 394 | 0 | 0 | portable-server |
 | `rest-client/test-client.ts` | whole | 230 | 230 | 0 | 0 | portable-server |
+| `server-portable/test-agents.ts` | whole | 117 | 117 | 0 | 0 | data-layer |
+| `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
 | `server-portable/test-auth.ts` | whole | 220 | 220 | 0 | 0 | portable-server |
-| `server-portable/test-e2e-sql.ts` | whole | 762 | 762 | 0 | 0 | data-layer |
+| `server-portable/test-chunk-context.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
+| `server-portable/test-chunking.ts` | whole | 43 | 43 | 0 | 0 | data-layer |
+| `server-portable/test-e2e-sql.ts` | whole | 761 | 761 | 0 | 0 | data-layer |
+| `server-portable/test-egress.ts` | whole | 167 | 167 | 0 | 0 | data-layer |
+| `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
+| `server-portable/test-local-provider.ts` | whole | 322 | 322 | 0 | 0 | data-layer |
+| `server-portable/test-plugin-ports.ts` | whole | 1424 | 1424 | 0 | 0 | data-layer |
+| `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 457 | 457 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 747 | 747 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 646 | 644 | 2 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard rest | 740 | 740 | 0 | 0 | preflight-rest |
+| `server-portable/test-rest-sql.ts` | whole | 646 | 646 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 848 | 848 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 1903 | 1903 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 1899 | 1899 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 338 | 338 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 1090 | 1090 | 0 | 0 | portable-server |
+| `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Jobs that did not succeed, whose rows may be missing or partial: `data-layer` (failure).
+Every job that runs suites succeeded.
