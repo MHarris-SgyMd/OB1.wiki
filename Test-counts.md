@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`f2c7affc7d9b`](https://github.com/MHarris-SgyMd/OB1/commit/f2c7affc7d9beb41601394723d7161864e13c120) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48666312265) · 2026-12-10T23:01:17Z
+Commit [`6e754ea4a33b`](https://github.com/MHarris-SgyMd/OB1/commit/6e754ea4a33b8cef9d28e7649c678c61c75d3c90) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48672823059) · 2026-12-10T23:42:39Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -26,6 +26,7 @@ Commit [`f2c7affc7d9b`](https://github.com/MHarris-SgyMd/OB1/commit/f2c7affc7d9b
 | `db/test-upgrade.ts` | whole | 948 | 948 | 0 | 0 | data-layer |
 | `db/test-weekly-digest.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-worker-bootstrap.ts` | whole | 189 | 189 | 0 | 0 | replay-gate |
+| `deploy/federated/test-broker.ts` | whole | 388 | 388 | 0 | 0 | repo-consistency |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-claim-validity.ts` | --self-check | 162 | 162 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
@@ -39,6 +40,8 @@ Commit [`f2c7affc7d9b`](https://github.com/MHarris-SgyMd/OB1/commit/f2c7affc7d9b
 | `integrations/test-writes.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 116 | 116 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 394 | 394 | 0 | 0 | portable-server |
+| `recipes/_shared/test-atomize-text.mjs` | whole | 67 | 67 | 0 | 0 | repo-consistency |
+| `recipes/_shared/test-gmail.mjs` | whole | 75 | 75 | 0 | 0 | repo-consistency |
 | `rest-client/test-client.ts` | whole | 230 | 230 | 0 | 0 | portable-server |
 | `server-portable/test-agents.ts` | whole | 117 | 117 | 0 | 0 | data-layer |
 | `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
