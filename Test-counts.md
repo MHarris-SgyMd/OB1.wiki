@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`b2ba2b777ea4`](https://github.com/MHarris-SgyMd/OB1/commit/b2ba2b777ea4aa86533608be49f30758bab96ed9) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48823280548) · 2026-12-11T16:28:15Z
+Commit [`ea9a5a49181a`](https://github.com/MHarris-SgyMd/OB1/commit/ea9a5a49181ad52245a025259ca2189e539a8ce6) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48826377685) · 2026-12-11T16:43:39Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -40,7 +40,7 @@ Commit [`b2ba2b777ea4`](https://github.com/MHarris-SgyMd/OB1/commit/b2ba2b777ea4
 | `integrations/test-auth.ts` | whole | 67 | 67 | 0 | 0 | portable-server |
 | `integrations/test-writes.ts` | whole | 18 | 18 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 116 | 116 | 0 | 3 | portable-server |
-| `mcp-server/test-mcp.ts` | whole | 394 | 394 | 0 | 0 | portable-server |
+| `mcp-server/test-mcp.ts` | whole | 436 | 436 | 0 | 0 | portable-server |
 | `recipes/_shared/test-atomize-text.mjs` | whole | 67 | 67 | 0 | 0 | repo-consistency |
 | `recipes/_shared/test-gmail.mjs` | whole | 75 | 75 | 0 | 0 | repo-consistency |
 | `rest-client/test-client.ts` | whole | 230 | 230 | 0 | 0 | portable-server |
