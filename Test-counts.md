@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`022990bc89c2`](https://github.com/MHarris-SgyMd/OB1/commit/022990bc89c2dd4ff41bf6ba3116f6ae2574afad) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48795385495) · 2026-12-11T14:06:25Z
+Commit [`dcdd0e64e8b9`](https://github.com/MHarris-SgyMd/OB1/commit/dcdd0e64e8b96f8615731be06ae7cdfe84586339) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/48802284900) · 2026-12-11T14:37:07Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -46,7 +46,7 @@ Commit [`022990bc89c2`](https://github.com/MHarris-SgyMd/OB1/commit/022990bc89c2
 | `rest-client/test-client.ts` | whole | 230 | 230 | 0 | 0 | portable-server |
 | `server-portable/test-agents.ts` | whole | 117 | 117 | 0 | 0 | data-layer |
 | `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
-| `server-portable/test-auth.ts` | whole | 220 | 220 | 0 | 0 | portable-server |
+| `server-portable/test-auth.ts` | whole | 236 | 236 | 0 | 0 | portable-server |
 | `server-portable/test-chunk-context.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
 | `server-portable/test-chunking.ts` | whole | 43 | 43 | 0 | 0 | data-layer |
 | `server-portable/test-e2e-sql.ts` | whole | 761 | 761 | 0 | 0 | data-layer |
