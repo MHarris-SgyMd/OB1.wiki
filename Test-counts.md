@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`285f9badef53`](https://github.com/MHarris-SgyMd/OB1/commit/285f9badef5336b865e949c0861ca21a7f3a7751) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49133810100) · 2026-12-13T16:34:28Z
+Commit [`669cc96a3800`](https://github.com/MHarris-SgyMd/OB1/commit/669cc96a3800fe2c85b426c2e4127056c6da8a12) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49135713951) · 2026-12-13T16:50:10Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -58,11 +58,11 @@ Commit [`285f9badef53`](https://github.com/MHarris-SgyMd/OB1/commit/285f9badef53
 | `server-portable/test-plugin-ports.ts` | whole | 1424 | 1424 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
-| `server-portable/test-preflight.ts` | shard first | 471 | 471 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 740 | 740 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 703 | 703 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard first | 475 | 475 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard rest | 742 | 742 | 0 | 0 | preflight-rest |
+| `server-portable/test-rest-sql.ts` | whole | 704 | 704 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 865 | 865 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 2020 | 2020 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 2033 | 2033 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 362 | 362 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 1090 | 1090 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
