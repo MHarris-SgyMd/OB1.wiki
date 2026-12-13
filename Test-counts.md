@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`c25a3d5b910c`](https://github.com/MHarris-SgyMd/OB1/commit/c25a3d5b910c06c19271572a62dee9b97e7c113a) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49147151098) · 2026-12-13T18:47:56Z
+Commit [`178e518e1daa`](https://github.com/MHarris-SgyMd/OB1/commit/178e518e1daa2bd85fbae314280138e92c564a0f) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49149283698) · 2026-12-13T19:09:34Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -28,7 +28,7 @@ Commit [`c25a3d5b910c`](https://github.com/MHarris-SgyMd/OB1/commit/c25a3d5b910c
 | `db/test-upgrade.ts` | whole | 963 | 963 | 0 | 0 | data-layer |
 | `db/test-weekly-digest.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-worker-bootstrap.ts` | whole | 189 | 189 | 0 | 0 | replay-gate |
-| `deploy/federated/test-broker.ts` | whole | 388 | 388 | 0 | 0 | repo-consistency |
+| `deploy/federated/test-broker.ts` | whole | 387 | 387 | 0 | 0 | repo-consistency |
 | `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
 | `evals/eval-claim-validity.ts` | --self-check | 162 | 162 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
