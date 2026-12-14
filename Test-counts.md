@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`61b6dbb20b59`](https://github.com/MHarris-SgyMd/OB1/commit/61b6dbb20b59fc530a43b431930b7af5971161cd) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49300459799) · 2026-12-14T13:53:29Z
+Commit [`0af8c0c71c6b`](https://github.com/MHarris-SgyMd/OB1/commit/0af8c0c71c6b68ac1b2a8d92e0754ae127523af1) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49303802834) · 2026-12-14T14:10:31Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -62,9 +62,9 @@ Commit [`61b6dbb20b59`](https://github.com/MHarris-SgyMd/OB1/commit/61b6dbb20b59
 | `server-portable/test-preflight.ts` | shard rest | 748 | 748 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 733 | 733 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 872 | 872 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 2163 | 2163 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 2164 | 2164 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 380 | 380 | 0 | 0 | data-layer |
-| `server-portable/test-thoughts.ts` | whole | 1090 | 1090 | 0 | 0 | portable-server |
+| `server-portable/test-thoughts.ts` | whole | 1096 | 1096 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
