@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`154e042a19f7`](https://github.com/MHarris-SgyMd/OB1/commit/154e042a19f7b6f467c8b51e0d90c51b45e285a2) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49288322247) · 2026-12-14T12:48:59Z
+Commit [`61b6dbb20b59`](https://github.com/MHarris-SgyMd/OB1/commit/61b6dbb20b59fc530a43b431930b7af5971161cd) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49300459799) · 2026-12-14T13:53:29Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -16,7 +16,7 @@ Commit [`154e042a19f7`](https://github.com/MHarris-SgyMd/OB1/commit/154e042a19f7
 | `db/test-live.ts` | shard extract | 462 | 462 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 396 | 396 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1235 | 1235 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard sleep | 204 | 204 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard sleep | 216 | 216 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 244 | 244 | 0 | 0 | db-live |
 | `db/test-parity-lanes.ts` | whole | 49 | 49 | 0 | 0 | replay-gate |
 | `db/test-parity-lock.ts` | whole | 91 | 91 | 0 | 0 | replay-gate |
