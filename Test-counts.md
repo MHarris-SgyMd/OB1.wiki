@@ -2,16 +2,16 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`7522394ffa62`](https://github.com/MHarris-SgyMd/OB1/commit/7522394ffa626c36390fb765b369da82886f5d00) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49620391143) · 2026-12-15T19:06:43Z
+Commit [`09d231d51233`](https://github.com/MHarris-SgyMd/OB1/commit/09d231d512334ac47ff5329c919dcc925e6360ab) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49624232127) · 2026-12-15T19:28:28Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `db/test-board-findings.ts` | whole | 74 | 74 | 0 | 0 | replay-gate |
 | `db/test-brain-compare.ts` | whole | 184 | 184 | 0 | 0 | replay-gate |
-| `db/test-cli.ts` | whole | 596 | 596 | 0 | 0 | replay-gate |
-| `db/test-connect.ts` | whole | 1064 | 1064 | 0 | 0 | replay-gate |
+| `db/test-cli.ts` | whole | 601 | 601 | 0 | 0 | replay-gate |
+| `db/test-connect.ts` | whole | 1069 | 1069 | 0 | 0 | replay-gate |
 | `db/test-coordinator.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
-| `db/test-engines.ts` | whole | 848 | 848 | 0 | 0 | replay-gate |
+| `db/test-engines.ts` | whole | 861 | 861 | 0 | 0 | replay-gate |
 | `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 462 | 462 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 396 | 396 | 0 | 0 | db-live |
