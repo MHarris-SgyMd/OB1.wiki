@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`42ce32cb9b2c`](https://github.com/MHarris-SgyMd/OB1/commit/42ce32cb9b2c2e21c45d38944ebfb60413ffb170) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49565432471) · 2026-12-15T14:55:58Z
+Commit [`89b55fae4199`](https://github.com/MHarris-SgyMd/OB1/commit/89b55fae41992273c4c3edf61c24ae10264f67dd) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49572967285) · 2026-12-15T15:27:48Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -15,7 +15,7 @@ Commit [`42ce32cb9b2c`](https://github.com/MHarris-SgyMd/OB1/commit/42ce32cb9b2c
 | `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 462 | 462 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 396 | 396 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1235 | 1235 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1241 | 1241 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 216 | 216 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 244 | 244 | 0 | 0 | db-live |
 | `db/test-parity-lanes.ts` | whole | 49 | 49 | 0 | 0 | replay-gate |
@@ -29,7 +29,7 @@ Commit [`42ce32cb9b2c`](https://github.com/MHarris-SgyMd/OB1/commit/42ce32cb9b2c
 | `db/test-weekly-digest.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-worker-bootstrap.ts` | whole | 189 | 189 | 0 | 0 | replay-gate |
 | `deploy/federated/test-broker.ts` | whole | 387 | 387 | 0 | 0 | repo-consistency |
-| `evals/board-replay.ts` | --self-check | 27 | 27 | 0 | 0 | portable-server |
+| `evals/board-replay.ts` | --self-check | 28 | 28 | 0 | 0 | portable-server |
 | `evals/eval-claim-validity.ts` | --self-check | 162 | 162 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
 | `evals/eval-priority-gates.ts` | --self-check | 43 | 43 | 0 | 0 | portable-server |
