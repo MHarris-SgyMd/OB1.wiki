@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`6cbdd051a074`](https://github.com/MHarris-SgyMd/OB1/commit/6cbdd051a074ef711a8bb80f75ac3b867f66f5ae) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49971808483) · 2026-12-17T04:08:05Z
+Commit [`6831b2d19421`](https://github.com/MHarris-SgyMd/OB1/commit/6831b2d1942120af2f32556a4c02f64679b02d9f) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/49973928298) · 2026-12-17T04:21:40Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -55,12 +55,12 @@ Commit [`6cbdd051a074`](https://github.com/MHarris-SgyMd/OB1/commit/6cbdd051a074
 | `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
 | `server-portable/test-local-provider.ts` | whole | 322 | 322 | 0 | 0 | data-layer |
-| `server-portable/test-plugin-ports.ts` | whole | 1455 | 1455 | 0 | 0 | data-layer |
+| `server-portable/test-plugin-ports.ts` | whole | 1456 | 1456 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 486 | 486 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 752 | 752 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 820 | 820 | 0 | 0 | data-layer |
+| `server-portable/test-rest-sql.ts` | whole | 824 | 824 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 932 | 932 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 2270 | 2270 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 396 | 396 | 0 | 0 | data-layer |
