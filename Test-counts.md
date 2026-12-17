@@ -2,14 +2,14 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`50109283e2b5`](https://github.com/MHarris-SgyMd/OB1/commit/50109283e2b5eb8a9961c49bb765bf7177ff3b11) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50079125812) · 2026-12-17T14:52:14Z
+Commit [`018b5847df3f`](https://github.com/MHarris-SgyMd/OB1/commit/018b5847df3fcc805724cad64b205af1faf2560f) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50084266771) · 2026-12-17T15:20:55Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `db/test-board-findings.ts` | whole | 74 | 74 | 0 | 0 | replay-gate |
 | `db/test-brain-compare.ts` | whole | 184 | 184 | 0 | 0 | replay-gate |
 | `db/test-cli.ts` | whole | 614 | 614 | 0 | 0 | replay-gate |
-| `db/test-connect.ts` | whole | 1090 | 1090 | 0 | 0 | replay-gate |
+| `db/test-connect.ts` | whole | 1094 | 1094 | 0 | 0 | replay-gate |
 | `db/test-coordinator.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-engines.ts` | whole | 934 | 934 | 0 | 0 | replay-gate |
 | `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
@@ -21,6 +21,7 @@ Commit [`50109283e2b5`](https://github.com/MHarris-SgyMd/OB1/commit/50109283e2b5
 | `db/test-parity-lanes.ts` | whole | 49 | 49 | 0 | 0 | replay-gate |
 | `db/test-parity-lock.ts` | whole | 91 | 91 | 0 | 0 | replay-gate |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
+| `db/test-schema.ts` | width 1024 | 4197 | 4197 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 768 | 4197 | 4197 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-slot-relay.ts` | whole | 191 | 191 | 0 | 0 | replay-gate |
@@ -68,4 +69,4 @@ Commit [`50109283e2b5`](https://github.com/MHarris-SgyMd/OB1/commit/50109283e2b5
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Jobs that did not succeed, whose rows may be missing or partial: `db-schema` (failure).
+Every job that runs suites succeeded.
