@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`54e8cf90ea6b`](https://github.com/MHarris-SgyMd/OB1/commit/54e8cf90ea6b6ed84907bb95cab3821fb45f503e) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50392550915) · 2026-12-18T21:42:08Z
+Commit [`54e8cf90ea6b`](https://github.com/MHarris-SgyMd/OB1/commit/54e8cf90ea6b6ed84907bb95cab3821fb45f503e) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50392550915) · 2026-12-18T21:51:38Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -28,6 +28,7 @@ Commit [`54e8cf90ea6b`](https://github.com/MHarris-SgyMd/OB1/commit/54e8cf90ea6b
 | `db/test-upgrade.ts` | whole | 995 | 995 | 0 | 0 | data-layer |
 | `db/test-weekly-digest.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-worker-bootstrap.ts` | whole | 189 | 189 | 0 | 0 | replay-gate |
+| `deploy/federated/test-broker.ts` | whole | 387 | 387 | 0 | 0 | repo-consistency |
 | `evals/board-replay.ts` | --self-check | 28 | 28 | 0 | 0 | portable-server |
 | `evals/eval-claim-validity.ts` | --self-check | 162 | 162 | 0 | 0 | portable-server |
 | `evals/eval-inferred-priority.ts` | --self-check | 140 | 140 | 0 | 0 | portable-server |
@@ -41,6 +42,8 @@ Commit [`54e8cf90ea6b`](https://github.com/MHarris-SgyMd/OB1/commit/54e8cf90ea6b
 | `integrations/test-writes.ts` | whole | 18 | 18 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 116 | 116 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 443 | 443 | 0 | 0 | portable-server |
+| `recipes/_shared/test-atomize-text.mjs` | whole | 67 | 67 | 0 | 0 | repo-consistency |
+| `recipes/_shared/test-gmail.mjs` | whole | 75 | 75 | 0 | 0 | repo-consistency |
 | `rest-client/test-client.ts` | whole | 248 | 248 | 0 | 0 | portable-server |
 | `server-portable/test-agents.ts` | whole | 117 | 117 | 0 | 0 | data-layer |
 | `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
@@ -66,4 +69,4 @@ Commit [`54e8cf90ea6b`](https://github.com/MHarris-SgyMd/OB1/commit/54e8cf90ea6b
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Jobs that did not succeed, whose rows may be missing or partial: `repo-consistency` (cancelled).
+Every job that runs suites succeeded.
