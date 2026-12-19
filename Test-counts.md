@@ -2,30 +2,30 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`0880213965a9`](https://github.com/MHarris-SgyMd/OB1/commit/0880213965a90fb5efdc190b879bc1846206f21c) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50415204881) · 2026-12-19T00:14:53Z
+Commit [`06594357001c`](https://github.com/MHarris-SgyMd/OB1/commit/06594357001c369d8ca71163f274ec962d45fd71) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50419549600) · 2026-12-19T00:46:47Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `db/test-board-findings.ts` | whole | 74 | 74 | 0 | 0 | replay-gate |
 | `db/test-brain-compare.ts` | whole | 184 | 184 | 0 | 0 | replay-gate |
-| `db/test-cli.ts` | whole | 614 | 614 | 0 | 0 | replay-gate |
+| `db/test-cli.ts` | whole | 616 | 616 | 0 | 0 | replay-gate |
 | `db/test-connect.ts` | whole | 1094 | 1094 | 0 | 0 | replay-gate |
 | `db/test-coordinator.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
-| `db/test-engines.ts` | whole | 975 | 975 | 0 | 0 | replay-gate |
+| `db/test-engines.ts` | whole | 979 | 979 | 0 | 0 | replay-gate |
 | `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 462 | 462 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 396 | 396 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1255 | 1255 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1277 | 1277 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 216 | 216 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 244 | 244 | 0 | 0 | db-live |
 | `db/test-parity-lanes.ts` | whole | 49 | 49 | 0 | 0 | replay-gate |
 | `db/test-parity-lock.ts` | whole | 91 | 91 | 0 | 0 | replay-gate |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 4269 | 4269 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 4269 | 4269 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 4285 | 4285 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 4285 | 4285 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-slot-relay.ts` | whole | 191 | 191 | 0 | 0 | replay-gate |
-| `db/test-upgrade.ts` | whole | 1001 | 1001 | 0 | 0 | data-layer |
+| `db/test-upgrade.ts` | whole | 1012 | 1012 | 0 | 0 | data-layer |
 | `db/test-weekly-digest.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-worker-bootstrap.ts` | whole | 189 | 189 | 0 | 0 | replay-gate |
 | `deploy/federated/test-broker.ts` | whole | 387 | 387 | 0 | 0 | repo-consistency |
