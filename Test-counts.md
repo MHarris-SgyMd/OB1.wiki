@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`5d18109adf9a`](https://github.com/MHarris-SgyMd/OB1/commit/5d18109adf9ab3eb240e53a9543af269047587f7) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50573970550) · 2026-12-20T03:18:44Z
+Commit [`543f2fe5e94a`](https://github.com/MHarris-SgyMd/OB1/commit/543f2fe5e94a3b05403be5ccdbb11c85cf02c3a8) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50576359377) · 2026-12-20T03:46:31Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -44,10 +44,10 @@ Commit [`5d18109adf9a`](https://github.com/MHarris-SgyMd/OB1/commit/5d18109adf9a
 | `mcp-server/test-mcp.ts` | whole | 443 | 443 | 0 | 0 | portable-server |
 | `recipes/_shared/test-atomize-text.mjs` | whole | 67 | 67 | 0 | 0 | repo-consistency |
 | `recipes/_shared/test-gmail.mjs` | whole | 75 | 75 | 0 | 0 | repo-consistency |
-| `rest-client/test-client.ts` | whole | 254 | 254 | 0 | 0 | portable-server |
+| `rest-client/test-client.ts` | whole | 260 | 260 | 0 | 0 | portable-server |
 | `server-portable/test-agents.ts` | whole | 117 | 117 | 0 | 0 | data-layer |
 | `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
-| `server-portable/test-auth.ts` | whole | 259 | 259 | 0 | 0 | portable-server |
+| `server-portable/test-auth.ts` | whole | 261 | 261 | 0 | 0 | portable-server |
 | `server-portable/test-chunk-context.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
 | `server-portable/test-chunking.ts` | whole | 43 | 43 | 0 | 0 | data-layer |
 | `server-portable/test-e2e-sql.ts` | whole | 797 | 797 | 0 | 0 | data-layer |
@@ -58,11 +58,11 @@ Commit [`5d18109adf9a`](https://github.com/MHarris-SgyMd/OB1/commit/5d18109adf9a
 | `server-portable/test-plugin-ports.ts` | whole | 1456 | 1456 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
-| `server-portable/test-preflight.ts` | shard first | 487 | 487 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 756 | 756 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 885 | 885 | 0 | 0 | data-layer |
-| `server-portable/test-rest.ts` | whole | 954 | 954 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 2363 | 2363 | 0 | 0 | portable-server |
+| `server-portable/test-preflight.ts` | shard first | 488 | 488 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard rest | 758 | 758 | 0 | 0 | preflight-rest |
+| `server-portable/test-rest-sql.ts` | whole | 893 | 893 | 0 | 0 | data-layer |
+| `server-portable/test-rest.ts` | whole | 976 | 976 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 2395 | 2395 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 397 | 397 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 1110 | 1110 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
