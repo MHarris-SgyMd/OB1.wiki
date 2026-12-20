@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`e925531ed734`](https://github.com/MHarris-SgyMd/OB1/commit/e925531ed734506a6e12c00e5b1c02166dd22306) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50656890963) · 2026-12-20T17:37:52Z
+Commit [`e925531ed734`](https://github.com/MHarris-SgyMd/OB1/commit/e925531ed734506a6e12c00e5b1c02166dd22306) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50656890963) · 2026-12-20T17:49:47Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -16,7 +16,7 @@ Commit [`e925531ed734`](https://github.com/MHarris-SgyMd/OB1/commit/e925531ed734
 | `db/test-live.ts` | shard extract | 462 | 462 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 396 | 396 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1277 | 1277 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard sleep | 216 | 215 | 1 | 0 | db-live |
+| `db/test-live.ts` | shard sleep | 216 | 216 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 244 | 244 | 0 | 0 | db-live |
 | `db/test-parity-lanes.ts` | whole | 49 | 49 | 0 | 0 | replay-gate |
 | `db/test-parity-lock.ts` | whole | 91 | 91 | 0 | 0 | replay-gate |
@@ -69,4 +69,4 @@ Commit [`e925531ed734`](https://github.com/MHarris-SgyMd/OB1/commit/e925531ed734
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Jobs that did not succeed, whose rows may be missing or partial: `db-live` (failure).
+Every job that runs suites succeeded.
