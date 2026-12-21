@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`7b3113c9ceeb`](https://github.com/MHarris-SgyMd/OB1/commit/7b3113c9ceeb1220c48709ec339b88eda19f2eba) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50728883749) · 2026-12-21T04:45:00Z
+Commit [`bc7caf0a0fd0`](https://github.com/MHarris-SgyMd/OB1/commit/bc7caf0a0fd03b25a4525888062db4ce276d5445) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50731915202) · 2026-12-21T05:20:01Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -25,7 +25,7 @@ Commit [`7b3113c9ceeb`](https://github.com/MHarris-SgyMd/OB1/commit/7b3113c9ceeb
 | `db/test-schema.ts` | width 1024 | 4286 | 4286 | 0 | 0 | db-schema |
 | `db/test-schema.ts` | width 1024, postgres | 4286 | 4286 | 0 | 0 | db-schema-pg |
 | `db/test-schema.ts` | width 768 | 4286 | 4286 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768, postgres | 4286 | 4286 | 0 | 0 | db-schema-pg |
+| `db/test-schema.ts` | width 768, postgres | 4286 | 4285 | 1 | 0 | db-schema-pg |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-slot-relay.ts` | whole | 191 | 191 | 0 | 0 | replay-gate |
 | `db/test-upgrade.ts` | whole | 1012 | 1012 | 0 | 0 | data-layer |
@@ -72,4 +72,4 @@ Commit [`7b3113c9ceeb`](https://github.com/MHarris-SgyMd/OB1/commit/7b3113c9ceeb
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Every job that runs suites succeeded.
+Jobs that did not succeed, whose rows may be missing or partial: `db-schema-pg` (failure).
