@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`fd368b9dba0d`](https://github.com/MHarris-SgyMd/OB1/commit/fd368b9dba0dd25ffd0c4875a15ba219b76986b2) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50884478779) · 2026-12-21T19:57:05Z
+Commit [`a128b25469cd`](https://github.com/MHarris-SgyMd/OB1/commit/a128b25469cd86ae04d532f05e04847c2b21bf9b) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50888898517) · 2026-12-21T20:22:49Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -21,8 +21,8 @@ Commit [`fd368b9dba0d`](https://github.com/MHarris-SgyMd/OB1/commit/fd368b9dba0d
 | `db/test-parity-lanes.ts` | whole | 49 | 49 | 0 | 0 | replay-gate |
 | `db/test-parity-lock.ts` | whole | 91 | 91 | 0 | 0 | replay-gate |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 4340 | 4340 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 4340 | 4340 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 4369 | 4369 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 4369 | 4369 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-slot-relay.ts` | whole | 191 | 191 | 0 | 0 | replay-gate |
 | `db/test-upgrade.ts` | whole | 1018 | 1018 | 0 | 0 | data-layer |
