@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`fce8d4409065`](https://github.com/MHarris-SgyMd/OB1/commit/fce8d4409065b9a703023a7a1abeb50565abd235) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50852175375) · 2026-12-21T17:21:25Z
+Commit [`1d016f95011a`](https://github.com/MHarris-SgyMd/OB1/commit/1d016f95011a42d85e1dcd4f2b77c6cc9ccb53bb) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50860194363) · 2026-12-21T17:51:51Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -27,7 +27,7 @@ Commit [`fce8d4409065`](https://github.com/MHarris-SgyMd/OB1/commit/fce8d4409065
 | `db/test-slot-relay.ts` | whole | 191 | 191 | 0 | 0 | replay-gate |
 | `db/test-upgrade.ts` | whole | 1018 | 1018 | 0 | 0 | data-layer |
 | `db/test-weekly-digest.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
-| `db/test-worker-bootstrap.ts` | whole | 189 | 189 | 0 | 0 | replay-gate |
+| `db/test-worker-bootstrap.ts` | whole | 191 | 191 | 0 | 0 | replay-gate |
 | `deploy/federated/test-broker.ts` | whole | 387 | 387 | 0 | 0 | repo-consistency |
 | `evals/board-replay.ts` | --self-check | 28 | 28 | 0 | 0 | portable-server |
 | `evals/eval-claim-validity.ts` | --self-check | 162 | 162 | 0 | 0 | portable-server |
@@ -45,9 +45,9 @@ Commit [`fce8d4409065`](https://github.com/MHarris-SgyMd/OB1/commit/fce8d4409065
 | `recipes/_shared/test-atomize-text.mjs` | whole | 61 | 61 | 0 | 0 | repo-consistency |
 | `recipes/_shared/test-gmail.mjs` | whole | 75 | 75 | 0 | 0 | repo-consistency |
 | `rest-client/test-client.ts` | whole | 260 | 260 | 0 | 0 | portable-server |
-| `server-portable/test-agents.ts` | whole | 117 | 117 | 0 | 0 | data-layer |
+| `server-portable/test-agents.ts` | whole | 125 | 125 | 0 | 0 | data-layer |
 | `server-portable/test-audit.ts` | whole | 66 | 66 | 0 | 0 | data-layer |
-| `server-portable/test-auth.ts` | whole | 261 | 261 | 0 | 0 | portable-server |
+| `server-portable/test-auth.ts` | whole | 289 | 289 | 0 | 0 | portable-server |
 | `server-portable/test-chunk-context.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
 | `server-portable/test-chunking.ts` | whole | 43 | 43 | 0 | 0 | data-layer |
 | `server-portable/test-e2e-sql.ts` | whole | 799 | 799 | 0 | 0 | data-layer |
@@ -57,11 +57,11 @@ Commit [`fce8d4409065`](https://github.com/MHarris-SgyMd/OB1/commit/fce8d4409065
 | `server-portable/test-local-provider.ts` | whole | 322 | 322 | 0 | 0 | data-layer |
 | `server-portable/test-plugin-ports.ts` | whole | 1459 | 1459 | 0 | 0 | data-layer |
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
-| `server-portable/test-plugins.ts` | whole | 308 | 308 | 0 | 0 | portable-server |
+| `server-portable/test-plugins.ts` | whole | 313 | 313 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 488 | 488 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 764 | 764 | 0 | 0 | preflight-rest |
+| `server-portable/test-preflight.ts` | shard rest | 767 | 767 | 0 | 0 | preflight-rest |
 | `server-portable/test-rest-sql.ts` | whole | 906 | 906 | 0 | 0 | data-layer |
-| `server-portable/test-rest.ts` | whole | 977 | 977 | 0 | 0 | portable-server |
+| `server-portable/test-rest.ts` | whole | 993 | 993 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 2407 | 2407 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 397 | 397 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 1110 | 1110 | 0 | 0 | portable-server |
