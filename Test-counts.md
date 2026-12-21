@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`9c1fc10df6de`](https://github.com/MHarris-SgyMd/OB1/commit/9c1fc10df6decd789678d61629e3e2ae4bf59007) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50873852743) · 2026-12-21T19:01:04Z
+Commit [`fd368b9dba0d`](https://github.com/MHarris-SgyMd/OB1/commit/fd368b9dba0dd25ffd0c4875a15ba219b76986b2) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50884478779) · 2026-12-21T19:57:05Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -36,8 +36,8 @@ Commit [`9c1fc10df6de`](https://github.com/MHarris-SgyMd/OB1/commit/9c1fc10df6de
 | `evals/eval-priority.ts` | --self-check | 94 | 94 | 0 | 0 | portable-server |
 | `evals/eval-projection-replay.ts` | --fixture-check | 30 | 30 | 0 | 0 | data-layer |
 | `evals/eval-projection-replay.ts` | --self-check | 121 | 121 | 0 | 0 | portable-server |
-| `evals/eval-write-path.ts` | --gate | 4 | 4 | 0 | 0 | data-layer |
-| `evals/eval-write-path.ts` | --self-check | 150 | 150 | 0 | 0 | portable-server |
+| `evals/eval-write-path.ts` | --gate | 8 | 8 | 0 | 0 | data-layer |
+| `evals/eval-write-path.ts` | --self-check | 172 | 172 | 0 | 0 | portable-server |
 | `integrations/test-auth.ts` | whole | 67 | 67 | 0 | 0 | portable-server |
 | `integrations/test-writes.ts` | whole | 18 | 18 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 116 | 116 | 0 | 3 | portable-server |
