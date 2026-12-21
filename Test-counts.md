@@ -2,14 +2,14 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`413c17d7a40e`](https://github.com/MHarris-SgyMd/OB1/commit/413c17d7a40e0e4b06f401be887873f05d7de9f1) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50697208615) · 2026-12-21T00:06:44Z
+Commit [`f8fc0f02f88f`](https://github.com/MHarris-SgyMd/OB1/commit/f8fc0f02f88f4e496e643aa578b500bd3621a519) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/50699627154) · 2026-12-21T00:27:21Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `db/test-board-findings.ts` | whole | 74 | 74 | 0 | 0 | replay-gate |
 | `db/test-brain-compare.ts` | whole | 184 | 184 | 0 | 0 | replay-gate |
-| `db/test-cli.ts` | whole | 616 | 616 | 0 | 0 | replay-gate |
-| `db/test-connect.ts` | whole | 1096 | 1096 | 0 | 0 | replay-gate |
+| `db/test-cli.ts` | whole | 621 | 621 | 0 | 0 | replay-gate |
+| `db/test-connect.ts` | whole | 1101 | 1101 | 0 | 0 | replay-gate |
 | `db/test-coordinator.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-engines.ts` | whole | 979 | 979 | 0 | 0 | replay-gate |
 | `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
@@ -21,8 +21,11 @@ Commit [`413c17d7a40e`](https://github.com/MHarris-SgyMd/OB1/commit/413c17d7a40e
 | `db/test-parity-lanes.ts` | whole | 49 | 49 | 0 | 0 | replay-gate |
 | `db/test-parity-lock.ts` | whole | 91 | 91 | 0 | 0 | replay-gate |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 4285 | 4285 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 4285 | 4285 | 0 | 0 | db-schema |
+| `db/test-replay.ts` | postgres | 2 | 2 | 0 | 0 | db-schema-pg |
+| `db/test-schema.ts` | width 1024 | 4286 | 4286 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024, postgres | 4286 | 4286 | 0 | 0 | db-schema-pg |
+| `db/test-schema.ts` | width 768 | 4286 | 4286 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768, postgres | 4286 | 4286 | 0 | 0 | db-schema-pg |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-slot-relay.ts` | whole | 191 | 191 | 0 | 0 | replay-gate |
 | `db/test-upgrade.ts` | whole | 1012 | 1012 | 0 | 0 | data-layer |
