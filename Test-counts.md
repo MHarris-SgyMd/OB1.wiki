@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`24db113f8d74`](https://github.com/MHarris-SgyMd/OB1/commit/24db113f8d74036070fcd78954e74926cec2cf82) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51088651548) · 2026-12-22T15:04:56Z
+Commit [`16ded89e0ede`](https://github.com/MHarris-SgyMd/OB1/commit/16ded89e0edebbfee3e050545f654789618843c4) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51115841066) · 2026-12-22T17:03:47Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -15,14 +15,14 @@ Commit [`24db113f8d74`](https://github.com/MHarris-SgyMd/OB1/commit/24db113f8d74
 | `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 462 | 462 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 396 | 396 | 0 | 0 | db-live |
-| `db/test-live.ts` | shard rest | 1283 | 1283 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard rest | 1287 | 1287 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sleep | 217 | 217 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard sweep | 252 | 252 | 0 | 0 | db-live |
 | `db/test-parity-lanes.ts` | whole | 49 | 49 | 0 | 0 | replay-gate |
 | `db/test-parity-lock.ts` | whole | 91 | 91 | 0 | 0 | replay-gate |
 | `db/test-replay.ts` | whole | 2 | 2 | 0 | 0 | replay-gate |
-| `db/test-schema.ts` | width 1024 | 4435 | 4435 | 0 | 0 | db-schema |
-| `db/test-schema.ts` | width 768 | 4435 | 4435 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 1024 | 4457 | 4457 | 0 | 0 | db-schema |
+| `db/test-schema.ts` | width 768 | 4457 | 4457 | 0 | 0 | db-schema |
 | `db/test-search-path.ts` | whole | 35 | 35 | 0 | 0 | db-live |
 | `db/test-slot-relay.ts` | whole | 191 | 191 | 0 | 0 | replay-gate |
 | `db/test-upgrade.ts` | whole | 1024 | 1024 | 0 | 0 | data-layer |
@@ -59,10 +59,10 @@ Commit [`24db113f8d74`](https://github.com/MHarris-SgyMd/OB1/commit/24db113f8d74
 | `server-portable/test-plugins-sql.ts` | whole | 146 | 146 | 0 | 0 | data-layer |
 | `server-portable/test-plugins.ts` | whole | 313 | 313 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 491 | 491 | 0 | 0 | data-layer |
-| `server-portable/test-preflight.ts` | shard rest | 775 | 775 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 917 | 917 | 0 | 0 | data-layer |
+| `server-portable/test-preflight.ts` | shard rest | 776 | 776 | 0 | 0 | preflight-rest |
+| `server-portable/test-rest-sql.ts` | whole | 918 | 918 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 1028 | 1028 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 2457 | 2457 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 2459 | 2459 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 397 | 397 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 1110 | 1110 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
