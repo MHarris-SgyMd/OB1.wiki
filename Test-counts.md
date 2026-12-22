@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`07a72c851ca1`](https://github.com/MHarris-SgyMd/OB1/commit/07a72c851ca1cff68c1a99727d7130ede279b1be) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51135171544) · 2026-12-22T18:36:45Z
+Commit [`1121565a78ca`](https://github.com/MHarris-SgyMd/OB1/commit/1121565a78ca53fb3757116ff355f3537a3b8ab3) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51140413148) · 2026-12-22T19:00:45Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
