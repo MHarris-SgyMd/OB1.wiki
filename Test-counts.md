@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`03eee2ef2f46`](https://github.com/MHarris-SgyMd/OB1/commit/03eee2ef2f4644b9178780de10eae2bf3b0e5bf4) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51519195990) · 2026-12-24T05:50:16Z
+Commit [`2a5196b644ae`](https://github.com/MHarris-SgyMd/OB1/commit/2a5196b644ae2dd19723e4da981442f538ae74c2) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51523784554) · 2026-12-24T06:38:10Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -42,7 +42,7 @@ Commit [`03eee2ef2f46`](https://github.com/MHarris-SgyMd/OB1/commit/03eee2ef2f46
 | `integrations/test-writes.ts` | whole | 18 | 18 | 0 | 0 | data-layer |
 | `jev/test-jev.ts` | whole | 116 | 116 | 0 | 3 | portable-server |
 | `mcp-server/test-mcp.ts` | whole | 443 | 443 | 0 | 0 | portable-server |
-| `recipes/_shared/test-atomize-text.mjs` | whole | 61 | 61 | 0 | 0 | repo-consistency |
+| `recipes/_shared/test-atomize-text.mjs` | whole | 67 | 67 | 0 | 0 | repo-consistency |
 | `recipes/_shared/test-gmail.mjs` | whole | 75 | 75 | 0 | 0 | repo-consistency |
 | `rest-client/test-client.ts` | whole | 268 | 268 | 0 | 0 | portable-server |
 | `server-portable/test-agents.ts` | whole | 125 | 125 | 0 | 0 | data-layer |
