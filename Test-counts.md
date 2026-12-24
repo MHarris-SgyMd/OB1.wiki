@@ -2,17 +2,17 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`2a5196b644ae`](https://github.com/MHarris-SgyMd/OB1/commit/2a5196b644ae2dd19723e4da981442f538ae74c2) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51523784554) · 2026-12-24T06:38:10Z
+Commit [`d0b3627c15c4`](https://github.com/MHarris-SgyMd/OB1/commit/d0b3627c15c4b82e651e8d21338e9d02211357ed) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51529322790) · 2026-12-24T06:58:22Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
 | `db/test-board-findings.ts` | whole | 74 | 74 | 0 | 0 | replay-gate |
 | `db/test-brain-compare.ts` | whole | 184 | 184 | 0 | 0 | replay-gate |
-| `db/test-cli.ts` | whole | 621 | 621 | 0 | 0 | replay-gate |
-| `db/test-connect.ts` | whole | 1103 | 1103 | 0 | 0 | replay-gate |
+| `db/test-cli.ts` | whole | 629 | 629 | 0 | 0 | replay-gate |
+| `db/test-connect.ts` | whole | 1109 | 1109 | 0 | 0 | replay-gate |
 | `db/test-coordinator.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-engines.ts` | whole | 979 | 979 | 0 | 0 | replay-gate |
-| `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
+| `db/test-live.ts` | shard claims | 254 | 253 | 1 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 462 | 462 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 396 | 396 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1287 | 1287 | 0 | 0 | db-live |
@@ -60,7 +60,7 @@ Commit [`2a5196b644ae`](https://github.com/MHarris-SgyMd/OB1/commit/2a5196b644ae
 | `server-portable/test-plugins.ts` | whole | 325 | 325 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 494 | 494 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 787 | 787 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 940 | 940 | 0 | 0 | data-layer |
+| `server-portable/test-rest-sql.ts` | whole | 946 | 946 | 0 | 0 | data-layer |
 | `server-portable/test-rest.ts` | whole | 1028 | 1028 | 0 | 0 | portable-server |
 | `server-portable/test-server.ts` | whole | 2475 | 2475 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 397 | 397 | 0 | 0 | data-layer |
@@ -69,4 +69,4 @@ Commit [`2a5196b644ae`](https://github.com/MHarris-SgyMd/OB1/commit/2a5196b644ae
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Every job that runs suites succeeded.
+Jobs that did not succeed, whose rows may be missing or partial: `db-live` (failure).
