@@ -2,7 +2,7 @@
 
 Each Brain Checks suite's assertion total on `main`, as the run of the last push to `main` counted it. Brain Checks writes this page (SMD-3614); an edit by hand is replaced at the next push.
 
-Commit [`d0b3627c15c4`](https://github.com/MHarris-SgyMd/OB1/commit/d0b3627c15c4b82e651e8d21338e9d02211357ed) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51529322790) · 2026-12-24T06:58:22Z
+Commit [`5cbae8f70809`](https://github.com/MHarris-SgyMd/OB1/commit/5cbae8f70809baa735e868cc77a93ec612706429) · [its run](https://github.com/MHarris-SgyMd/OB1/actions/runs/51532215446) · 2026-12-24T07:12:03Z
 
 | Suite | Run | Assertions | Passed | Failed | Skipped | Job |
 |---|---|---:|---:|---:|---:|---|
@@ -12,7 +12,7 @@ Commit [`d0b3627c15c4`](https://github.com/MHarris-SgyMd/OB1/commit/d0b3627c15c4
 | `db/test-connect.ts` | whole | 1109 | 1109 | 0 | 0 | replay-gate |
 | `db/test-coordinator.ts` | whole | 71 | 71 | 0 | 0 | replay-gate |
 | `db/test-engines.ts` | whole | 979 | 979 | 0 | 0 | replay-gate |
-| `db/test-live.ts` | shard claims | 254 | 253 | 1 | 0 | db-live |
+| `db/test-live.ts` | shard claims | 254 | 254 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard extract | 462 | 462 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard long | 396 | 396 | 0 | 0 | db-live |
 | `db/test-live.ts` | shard rest | 1287 | 1287 | 0 | 0 | db-live |
@@ -50,7 +50,7 @@ Commit [`d0b3627c15c4`](https://github.com/MHarris-SgyMd/OB1/commit/d0b3627c15c4
 | `server-portable/test-auth.ts` | whole | 293 | 293 | 0 | 0 | portable-server |
 | `server-portable/test-chunk-context.ts` | whole | 21 | 21 | 0 | 0 | data-layer |
 | `server-portable/test-chunking.ts` | whole | 43 | 43 | 0 | 0 | data-layer |
-| `server-portable/test-e2e-sql.ts` | whole | 801 | 801 | 0 | 0 | data-layer |
+| `server-portable/test-e2e-sql.ts` | whole | 802 | 802 | 0 | 0 | data-layer |
 | `server-portable/test-egress.ts` | whole | 167 | 167 | 0 | 0 | data-layer |
 | `server-portable/test-embedding-dimensions.ts` | whole | 11 | 11 | 0 | 0 | data-layer |
 | `server-portable/test-jobs.ts` | whole | 45 | 45 | 0 | 0 | portable-server |
@@ -60,13 +60,13 @@ Commit [`d0b3627c15c4`](https://github.com/MHarris-SgyMd/OB1/commit/d0b3627c15c4
 | `server-portable/test-plugins.ts` | whole | 325 | 325 | 0 | 0 | portable-server |
 | `server-portable/test-preflight.ts` | shard first | 494 | 494 | 0 | 0 | data-layer |
 | `server-portable/test-preflight.ts` | shard rest | 787 | 787 | 0 | 0 | preflight-rest |
-| `server-portable/test-rest-sql.ts` | whole | 946 | 946 | 0 | 0 | data-layer |
-| `server-portable/test-rest.ts` | whole | 1028 | 1028 | 0 | 0 | portable-server |
-| `server-portable/test-server.ts` | whole | 2475 | 2475 | 0 | 0 | portable-server |
+| `server-portable/test-rest-sql.ts` | whole | 957 | 957 | 0 | 0 | data-layer |
+| `server-portable/test-rest.ts` | whole | 1030 | 1030 | 0 | 0 | portable-server |
+| `server-portable/test-server.ts` | whole | 2489 | 2489 | 0 | 0 | portable-server |
 | `server-portable/test-store-sql.ts` | whole | 397 | 397 | 0 | 0 | data-layer |
 | `server-portable/test-thoughts.ts` | whole | 1110 | 1110 | 0 | 0 | portable-server |
 | `server-portable/test-update-delete.ts` | whole | 98 | 98 | 0 | 0 | data-layer |
 
 A run's skipped cases could not run there (a group its Postgres lacks, say) and are not in its total.
 
-Jobs that did not succeed, whose rows may be missing or partial: `db-live` (failure).
+Every job that runs suites succeeded.
